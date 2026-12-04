@@ -1,6 +1,6 @@
 {
   "voucherNo": "AHT-UMR-2026-0853",
-  "pnr": "EXYBTN",
+  "pnr": "IO8VUJ",
   "issueDate": "03 December 2026",
   "package": "16 Days Umrah (Sharing)",
   "company": {
@@ -22,19 +22,19 @@
   "flights": [
     {
       "sector": "Sialkot (SKT) → Jeddah (JED)",
-      "airline": "AIRSIAL — PF 720",
-      "date": "04 Dec 2026",
-      "departure": "21:30",
-      "arrival": "01:55",
+      "airline": "SALAM AIR — OV 285",
+      "date": "05 Dec 2026",
+      "departure": "13:25",
+      "arrival": "15:55",
       "baggage": "20kg",
       "class": "Economy"
     },
     {
       "sector": "Jeddah (JED) → Sialkot (SKT)",
-      "airline": "AIRSIAL — PF 721",
+      "airline": "SALAM AIR — OV 286",
       "date": "20 Dec 2026",
-      "departure": "03:25",
-      "arrival": "10:25",
+      "departure": "16:55",
+      "arrival": "13:00",
       "baggage": "20kg",
       "class": "Economy"
     }
@@ -82,8 +82,8 @@
       "route": "Jeddah Airport → Makkah Hotel",
       "date": "04 Dec 2026",
       "vehicle": "Shared Coaster",
-      "remarks": "Meet and assist at airport +966 59 348 6822 Aftab",
-      "description": "Jeddah Airport → Makkah Hotel — Meet and assist at airport +966 59 348 6822 Aftab"
+      "remarks": "Meet and assist at airport",
+      "description": "Jeddah Airport → Makkah Hotel — Meet and assist at airport"
     },
     {
       "route": "Makkah Hotel → Madinah Hotel",
