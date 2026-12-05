@@ -1,0 +1,84 @@
+{
+  "voucherNo": "AHT-UMR-2026-0855",
+  "pnr": "9Y87YT",
+  "issueDate": "05 December 2026",
+  "package": "12 Days Umrah (Sharing)",
+  "company": {
+    "name": "Allahoo Travels & Tours",
+    "tagline": "HAJJ • UMRAH • ZIYARAT • TICKETING",
+    "address": "",
+    "phone": "0334-7789786",
+    "iata": ""
+  },
+  "passengers": [
+    {
+      "name": "TAYABA ZAHID ALI",
+      "passport": "BQ*****52",
+      "nationality": "Pakistani",
+      "visaType": "Umrah",
+      "visaNo": "6179181559"
+    },
+    {
+      "name": "MUHAMMAD KHAN",
+      "passport": "PB*****51",
+      "nationality": "Pakistani",
+      "visaType": "Umrah",
+      "visaNo": "6179181549"
+    }
+  ],
+  "flights": [
+    {
+      "sector": "Karachi (KHI) → Madinah (MED)",
+      "airline": "PIA — PK 743",
+      "date": "08 Dec 2026",
+      "departure": "22:30",
+      "arrival": "01:00",
+      "baggage": "30kg",
+      "class": "Economy"
+    },
+    {
+      "sector": "Jeddah (JED) → Karachi (KHI)",
+      "airline": "PIA — PK 732",
+      "date": "20 Dec 2026",
+      "departure": "00:05",
+      "arrival": "06:10",
+      "baggage": "20kg",
+      "class": "Economy"
+    }
+  ],
+  "hotels": [
+    {
+      "city": "Madinah",
+      "hotel": "Al Eiman Royal",
+      "checkin": "08 Dec 2026",
+      "checkout": "19 Dec 2026",
+      "nights": 11,
+      "roomType": "SHARING",
+      "meals": "R/O",
+      "hcn": "",
+      "ref": "",
+      "distance": ""
+    }
+  ],
+  "transport": [
+    {
+      "route": "Madinah Airport → Madinah Hotel",
+      "date": "08 Dec 2026",
+      "vehicle": "Shared Coaster",
+      "remarks": "Meet and assist at airport",
+      "description": "Madinah Airport → Madinah Hotel — Meet and assist at airport"
+    },
+    {
+      "route": "Madinah Hotel → Jeddah Airport",
+      "date": "19 Dec 2026",
+      "vehicle": "Shared Coaster",
+      "remarks": "Airport Drop Off",
+      "description": "Madinah Hotel → Jeddah Airport — Airport Drop Off"
+    }
+  ],
+  "emergency": {
+    "pakistan": "Allahoo Travels & Tours — Tel: 0334-7789786",
+    "saudi": "Mr. Javed Fazle Rabbi, +966 54 190 2152"
+  },
+  "specialInstructions": ""
+}
