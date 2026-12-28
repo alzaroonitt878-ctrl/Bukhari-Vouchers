@@ -36,19 +36,19 @@
   "flights": [
     {
       "sector": "Sialkot (SKT) → Jeddah (JED)",
-      "airline": "AIRSIAL — PF 720",
-      "date": "28 Dec 2026",
-      "departure": "21:25",
-      "arrival": "01:35",
+      "airline": "FLYNAS — XY 680",
+      "date": "29 Dec 2026",
+      "departure": "12:10",
+      "arrival": "16:50",
       "baggage": "20kg",
       "class": "Economy"
     },
     {
       "sector": "Jeddah (JED) → Sialkot (SKT)",
-      "airline": "AIRSIAL — PF 721",
-      "date": "13 Jan 2027",
-      "departure": "03:10",
-      "arrival": "10:10",
+      "airline": "PIA — PK 746",
+      "date": "14 Jan 2027",
+      "departure": "06:30",
+      "arrival": "13:35",
       "baggage": "20kg",
       "class": "Economy"
     }
