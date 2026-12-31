@@ -1,0 +1,122 @@
+{
+  "voucherNo": "BTT-UMR-2027-0880",
+  "pnr": "9YLK81",
+  "issueDate": "01 January 2027",
+  "package": "14 Days Umrah (Sharing)",
+  "company": {
+    "name": "Bukhari Travel & Tourism Services",
+    "tagline": "HAJJ • UMRAH • ZIYARAT • TICKETING",
+    "address": "Shop No. 1, Safety Pride, Dr. Daud Pota Road, Near Cantt Station, Karachi",
+    "phone": "0321-2031650",
+    "iata": "27300136"
+  },
+  "passengers": [
+    {
+      "name": "SEHAR",
+      "passport": "RQ*****62",
+      "nationality": "Pakistani",
+      "visaType": "Umrah",
+      "visaNo": "6179447151"
+    },
+    {
+      "name": "ANAM FATIMA",
+      "passport": "QS*****12",
+      "nationality": "Pakistani",
+      "visaType": "Umrah",
+      "visaNo": "6179447153"
+    }
+  ],
+  "flights": [
+    {
+      "sector": "Sialkot (SKT) → Jeddah (JED)",
+      "airline": "PIA — PK 745",
+      "date": "01 Jan 2027",
+      "departure": "14:05",
+      "arrival": "20:00",
+      "baggage": "",
+      "class": "Economy"
+    },
+    {
+      "sector": "Jeddah (JED) → Sialkot (SKT)",
+      "airline": "PIA — PK 746",
+      "date": "14 Jan 2027",
+      "departure": "06:30",
+      "arrival": "13:35",
+      "baggage": "20kg",
+      "class": "Economy"
+    }
+  ],
+  "hotels": [
+    {
+      "city": "Makkah",
+      "hotel": "DAR HASSAN",
+      "checkin": "01 Jan 2027",
+      "checkout": "05 Jan 2027",
+      "nights": 4,
+      "roomType": "SHARING",
+      "meals": "R/O",
+      "hcn": "",
+      "ref": "",
+      "distance": ""
+    },
+    {
+      "city": "Madinah",
+      "hotel": "Al Eiman Royal",
+      "checkin": "05 Jan 2027",
+      "checkout": "12 Jan 2027",
+      "nights": 7,
+      "roomType": "SHARING",
+      "meals": "R/O",
+      "hcn": "",
+      "ref": "",
+      "distance": ""
+    },
+    {
+      "city": "Makkah",
+      "hotel": "DAR HASSAN",
+      "checkin": "12 Jan 2027",
+      "checkout": "14 Jan 2027",
+      "nights": 2,
+      "roomType": "SHARING",
+      "meals": "R/O",
+      "hcn": "",
+      "ref": "",
+      "distance": ""
+    }
+  ],
+  "transport": [
+    {
+      "route": "Jeddah Airport → Makkah Hotel",
+      "date": "01 Jan 2027",
+      "vehicle": "Shared Coaster",
+      "remarks": "Meet and assist at airport  +966 59 348 6822 Aftab",
+      "description": "Jeddah Airport → Makkah Hotel — Meet and assist at airport  +966 59 348 6822 Aftab"
+    },
+    {
+      "route": "Makkah Hotel → Madinah Hotel",
+      "date": "05 Jan 2027",
+      "vehicle": "Shared Coaster",
+      "remarks": "Including Ziyarat of Makkah",
+      "description": "Makkah Hotel → Madinah Hotel — Including Ziyarat of Makkah"
+    },
+    {
+      "route": "Madinah Hotel → Makkah Hotel",
+      "date": "12 Jan 2027",
+      "vehicle": "Shared Coaster",
+      "remarks": "Including Ziyarat of Madinah",
+      "description": "Madinah Hotel → Makkah Hotel — Including Ziyarat of Madinah"
+    },
+    {
+      "route": "Makkah Hotel → Jeddah Airport",
+      "date": "14 Jan 2027",
+      "vehicle": "Shared Coaster",
+      "remarks": "Airport Drop Off",
+      "description": "Makkah Hotel → Jeddah Airport — Airport Drop Off"
+    }
+  ],
+  "emergency": {
+    "pakistan": "Bukhari Travels & Tours — Tel: 0321-2031650",
+    "saudi": "Mr. Javed Fazle Rabbi, +966 54 190 2152"
+  },
+  "specialInstructions": ""
+}
